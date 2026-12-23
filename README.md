@@ -1,4 +1,12 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/capybara.svg" width="160" height="160" alt="顶着橘子泡温泉的卡皮巴拉" />
+</p>
+
+<p align="center">
+  <strong>Steady06 · 情绪稳定的老六</strong><br>
+  Stay curious. Build steadily.<br>
+  保持好奇，稳步前行。
+</p>
 
 <!--
 **Steady06/Steady06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
