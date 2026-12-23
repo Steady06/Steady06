@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+  <title>橘子温泉 · 晴天小憩</title>
+  <rect width="512" height="512" fill="#99dcfa"/>
+  <circle cx="378" cy="111" r="46" fill="#ffdf79"/>
+  <g fill="#fff">
+    <path d="M0 124V98Q21 79 45 94C52 59 103 54 116 91Q149 85 156 124ZM395 148Q400 127 423 129Q443 86 483 118L512 114V148Z"/>
+    <path d="M66 267C9 220 105 210 64 150C136 210 44 222 66 267ZM438 282C395 234 474 219 438 172C501 222 426 239 438 282Z"/>
+    <path d="M151 79Q154 62 166 60Q154 58 151 42Q149 58 136 60Q149 62 151 79ZM393 226Q396 205 410 202Q396 199 393 178Q390 199 376 202Q390 205 393 226Z"/>
+  </g>
+  <path fill="#83a3ae" d="M0 279Q34 260 60 303Q94 280 128 327L391 324Q412 286 451 302Q480 255 512 274V370H0Z"/>
+  <path fill="#68d9cf" d="M0 322Q69 313 133 326L385 330Q442 310 512 326V512H0Z"/>
+  <g stroke="#61372f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#f2b471">
+      <path d="M114 199C65 147 144 98 169 155M305 148C331 94 408 132 362 187"/>
+      <path d="M74 390C73 330 97 319 99 251C102 158 175 125 234 128C318 111 375 163 389 225C401 270 459 281 436 377L403 412H109Z"/>
+    </g>
+    <path fill="none" stroke-width="6" d="M120 168Q117 148 137 153M334 145Q352 135 355 154"/>
+    <path fill="#ff972d" d="M178 94C180 66 206 54 232 62C262 49 292 70 290 99C289 124 266 135 234 135C201 135 177 124 178 94Z"/>
+    <path fill="#83ce70" d="M232 62Q239 21 298 35Q279 80 232 62Z"/>
+    <path fill="none" stroke-width="10" d="M144 243Q168 263 196 243M307 233Q328 249 349 229"/>
+    <path fill="none" stroke-width="5" d="M151 210L169 205M309 200L325 202"/>
+    <path fill="#c78054" stroke-width="6" d="M218 336C213 277 269 253 318 255C382 255 410 296 401 336C394 372 355 389 304 388C260 390 222 373 218 336Z"/>
+    <path fill="#61372f" d="M289 292Q315 279 345 289Q356 295 343 307Q319 327 294 308Q280 297 289 292Z"/>
+    <path fill="none" stroke-width="6" d="M319 312V330Q304 347 285 334M319 330Q334 345 351 331"/>
+  </g>
+  <g fill="#ff9282">
+    <ellipse cx="158" cy="286" rx="35" ry="17"/>
+    <ellipse cx="370" cy="257" rx="20" ry="11"/>
+  </g>
+  <path stroke="#fff0d5" stroke-width="4" stroke-linecap="round" d="M145 282l-5 9M159 282l-5 9M173 282l-5 9M368 254l-4 6M378 254l-4 6"/>
+  <path fill="#68d9cf" d="M0 386Q64 351 150 372T310 381Q422 349 512 377V512H0Z"/>
+  <g fill="none" stroke="#f5fffb" stroke-linecap="round">
+    <path stroke-width="10" d="M28 374Q79 353 150 372T310 381Q402 355 480 370"/>
+    <path stroke-width="7" d="M99 410Q127 406 157 416M202 440Q234 447 262 441M322 419Q349 406 390 407"/>
+  </g>
+</svg>
