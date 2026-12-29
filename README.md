@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/capybara.svg" width="160" height="160" alt="顶着橘子泡温泉的卡皮巴拉" />
+  <img src="./assets/capybara-round.svg" width="160" height="160" alt="顶着橘子泡温泉的卡皮巴拉" />
 </p>
 
 <p align="center">
